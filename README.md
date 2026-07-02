@@ -1,14 +1,14 @@
-# Vatix Protocol Landing Page
+# V-PTL Protocol Landing Page
 
-Pre-launch landing page for Vatix Protocol - the first fully open-source prediction market platform built on Stellar blockchain.
+Pre-launch landing page for V-PTL Protocol - the first fully open-source prediction market platform built on Stellar blockchain.
 
 ## 🚀 Live Site
 
-[vatix-landing.vercel.app](https://vatix-landing.vercel.app)
+[V-PTL-landing.vercel.app](https://V-PTL-landing.vercel.app)
 
 ## 📋 About
 
-This is the official landing page for Vatix Protocol, featuring:
+This is the official landing page for V-PTL Protocol, featuring:
 
 - Project overview and value proposition
 - Development roadmap and progress tracking
@@ -28,8 +28,8 @@ This is the official landing page for Vatix Protocol, featuring:
 ## 🏃‍♂️ Running Locally
 ```bash
 # Clone the repository
-git clone https://github.com/vatix-protocol/vatix-landing.git
-cd vatix-landing
+git clone https://github.com/V-PTL-protocol/V-PTL-landing.git
+cd V-PTL-landing
 
 # Install dependencies
 pnpm install
@@ -64,7 +64,7 @@ VITE_MAILCHIMP_U=your-u-parameter
 
 ## 📝 Project Structure
 ```
-vatix-landing/
+V-PTL-landing/
 ├── src/
 │   ├── components/
 │   │   ├── sections/      # Page sections (Hero, Problem, etc.)
@@ -79,11 +79,11 @@ vatix-landing/
 
 ## 🤝 Contributing
 
-This is the marketing site for Vatix Protocol. For contributing to the core protocol:
+This is the marketing site for V-PTL Protocol. For contributing to the core protocol:
 
-- [Smart Contracts](https://github.com/vatix-protocol/vatix-contract)
-- [Backend](https://github.com/vatix-protocol/vatix-backend)
-- [Documentation](https://github.com/vatix-protocol/vatix-docs)
+- [Smart Contracts](https://github.com/V-PTL-protocol/V-PTL-contract)
+- [Backend](https://github.com/V-PTL-protocol/V-PTL-backend)
+- [Documentation](https://github.com/V-PTL-protocol/V-PTL-docs)
 
 ## 📄 License
 
@@ -92,5 +92,5 @@ MIT License - see [LICENSE](LICENSE) for details
 ## 🔗 Links
 
 - [Main Website] *(coming soon)*
-- [GitHub Organization](https://github.com/vatix-protocol)
-- [Documentation](https://github.com/vatix-protocol/vatix-docs)
+- [GitHub Organization](https://github.com/V-PTL-protocol)
+- [Documentation](https://github.com/V-PTL-protocol/V-PTL-docs)
