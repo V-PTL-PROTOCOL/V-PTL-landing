@@ -171,7 +171,7 @@ const Progress = () => {
           className="text-center mt-8"
         >
           <a
-            href="https://github.com/vatix-protocol"
+            href="https://github.com/V-PTL-protocol"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 text-accent-cyan hover:text-accent-cyan/80 transition-colors font-semibold"

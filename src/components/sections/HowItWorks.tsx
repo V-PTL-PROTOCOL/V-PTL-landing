@@ -80,7 +80,7 @@ const HowItWorks = () => {
           className="text-center"
         >
           <a
-            href="https://github.com/vatix-protocol/vatix-docs"
+            href="https://github.com/V-PTL-protocol/V-PTL-docs"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 text-accent-cyan hover:text-accent-cyan/80 transition-colors font-semibold"

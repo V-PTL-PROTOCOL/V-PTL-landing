@@ -17,7 +17,7 @@ const OpenSource = () => {
 
   useEffect(() => {
     // TODO: Replace with actual GitHub API calls
-    // Example: fetch('https://api.github.com/repos/vatix-protocol/vatix-backend')
+    // Example: fetch('https://api.github.com/repos/V-PTL-protocol/V-PTL-backend')
     setStats({
       stars: 12,
       forks: 3,
@@ -28,25 +28,25 @@ const OpenSource = () => {
 
   const repositories = [
     {
-      name: 'vatix-contracts',
+      name: 'V-PTL-contracts',
       description: 'Soroban smart contracts (Rust)',
-      url: 'https://github.com/vatix-protocol/vatix-contracts'
+      url: 'https://github.com/V-PTL-protocol/V-PTL-contracts'
     },
     {
-      name: 'vatix-backend',
+      name: 'V-PTL-backend',
       description: 'Order matching & settlement (Node.js)',
-      url: 'https://github.com/vatix-protocol/vatix-backend'
+      url: 'https://github.com/V-PTL-protocol/V-PTL-backend'
     },
     {
-      name: 'vatix-frontend',
+      name: 'V-PTL-frontend',
       description: 'User interface (React) [Coming Soon]',
-      url: 'https://github.com/vatix-protocol/vatix-frontend',
+      url: 'https://github.com/V-PTL-protocol/V-PTL-frontend',
       comingSoon: true
     },
     {
-      name: 'vatix-docs',
+      name: 'V-PTL-docs',
       description: 'Technical documentation',
-      url: 'https://github.com/vatix-protocol/vatix-docs'
+      url: 'https://github.com/V-PTL-protocol/V-PTL-docs'
     }
   ];
 
@@ -69,7 +69,7 @@ const OpenSource = () => {
           transition={{ duration: 0.6, delay: 0.2 }}
           className="text-center text-gray-400 text-lg mb-16 max-w-3xl mx-auto"
         >
-          Vatix is fully open-source under MIT license. Our modular architecture across four
+          V-PTL is fully open-source under MIT license. Our modular architecture across four
           repositories enables developers worldwide to contribute.
         </motion.p>
 
@@ -167,7 +167,7 @@ const OpenSource = () => {
 
             {/* CTA */}
             <a
-              href="https://github.com/vatix-protocol"
+              href="https://github.com/V-PTL-protocol"
               target="_blank"
               rel="noopener noreferrer"
               className="block w-full px-6 py-4 bg-gradient-to-r from-accent-cyan to-stellar-purple text-white font-semibold rounded-lg hover:opacity-90 transition-opacity text-center"
