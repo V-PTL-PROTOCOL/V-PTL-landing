@@ -64,7 +64,7 @@ const Problem = () => {
             className="bg-primary-900/50 border border-accent-cyan/30 rounded-xl p-8"
           >
             <h3 className="text-2xl font-bold mb-6 text-accent-cyan">
-              Vatix Solves This:
+              V-PTL Solves This:
             </h3>
             <ul className="space-y-4">
               {solutions.map((solution, index) => (

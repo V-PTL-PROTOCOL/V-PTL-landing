@@ -20,7 +20,7 @@ const Hero = () => {
         >
           <img
             src="/logo_zoom.png"
-            alt="Vatix Protocol"
+            alt="V-PTL Protocol"
             className="h-16 md:h-20"
             style={{ filter: "drop-shadow(0 0 20px rgba(0, 212, 255, 0.3))" }}
           />
@@ -83,7 +83,7 @@ const Hero = () => {
           </a>
 
           <a
-            href="https://github.com/vatix-protocol"
+            href="https://github.com/V-PTL-protocol"
             target="_blank"
             rel="noopener noreferrer"
             className="px-8 py-4 bg-primary-800 border border-primary-700 text-white font-semibold rounded-lg hover:bg-primary-700 transition-colors flex items-center gap-2 w-full sm:w-auto justify-center"
