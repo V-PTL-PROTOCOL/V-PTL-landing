@@ -47,7 +47,7 @@ const Team = () => {
               </p>
               <p className="text-gray-400 leading-relaxed mb-6">
                 Full-stack developer with expertise in blockchain, backend systems, and
-                distributed architecture. Building Vatix full-time with plans to expand
+                distributed architecture. Building V-PTL full-time with plans to expand
                 the team post-funding.
               </p>
 

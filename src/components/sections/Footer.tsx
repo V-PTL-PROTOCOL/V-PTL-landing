@@ -6,8 +6,8 @@ const Footer = () => {
 
   const footerLinks = {
     product: [
-      { name: 'Documentation', url: 'https://github.com/vatix-protocol/vatix-docs' },
-      { name: 'GitHub', url: 'https://github.com/vatix-protocol' },
+      { name: 'Documentation', url: 'https://github.com/V-PTL-protocol/V-PTL-docs' },
+      { name: 'GitHub', url: 'https://github.com/V-PTL-protocol' },
       { name: 'Roadmap', url: '#roadmap' }
     ],
     community: [
@@ -22,7 +22,7 @@ const Footer = () => {
     legal: [
       { name: 'Privacy Policy', url: '#' },
       { name: 'Terms of Service', url: '#' },
-      { name: 'License (MIT)', url: 'https://github.com/vatix-protocol/vatix-contracts/blob/main/LICENSE' }
+      { name: 'License (MIT)', url: 'https://github.com/V-PTL-protocol/V-PTL-contracts/blob/main/LICENSE' }
     ]
   };
 
@@ -36,7 +36,7 @@ const Footer = () => {
             <div className="flex items-center gap-3 mb-4">
               <img
                 src="/logo_zoom.png"
-                alt="Vatix Protocol"
+                alt="V-PTL Protocol"
                 className="h-10"
                 // style={{ filter: "brightness(0) invert(1)" }}
               />
@@ -48,7 +48,7 @@ const Footer = () => {
             {/*TODO: Social icons */}
             {/* <div className="flex gap-3">
               <a
-                href="https://github.com/vatix-protocol"
+                href="https://github.com/V-PTL-protocol"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="p-2 bg-primary-800 rounded-lg hover:bg-primary-700 transition-colors"
@@ -141,7 +141,7 @@ const Footer = () => {
         <div className="pt-8 border-t border-primary-800">
           <div className="flex flex-col md:flex-row justify-between items-center gap-4">
             <p className="text-gray-500 text-sm text-center md:text-left">
-              © {currentYear} Vatix Protocol. Built on Stellar. Open Source (MIT).
+              © {currentYear} V-PTL Protocol. Built on Stellar. Open Source (MIT).
             </p>
 
             <div className="flex flex-wrap gap-4 justify-center">
@@ -161,7 +161,7 @@ const Footer = () => {
 
           {/* Disclaimer */}
           <p className="text-gray-600 text-xs text-center mt-6 max-w-3xl mx-auto">
-            Disclaimer: Vatix Protocol is in active development. Prediction markets may
+            Disclaimer: V-PTL Protocol is in active development. Prediction markets may
             not be available in all jurisdictions. Please check local regulations.
           </p>
         </div>

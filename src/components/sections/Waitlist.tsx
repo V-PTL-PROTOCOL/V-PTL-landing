@@ -65,7 +65,7 @@ const Waitlist = () => {
             Join the <span className="gradient-text">Waitlist</span>
           </h2>
           <p className="text-xl text-gray-400 max-w-2xl mx-auto">
-            Be first to know when Vatix launches. Get exclusive early access and updates on
+            Be first to know when V-PTL launches. Get exclusive early access and updates on
             development progress.
           </p>
         </motion.div>
@@ -176,7 +176,7 @@ const Waitlist = () => {
               <span>Twitter</span>
             </a>
             <a
-              href="https://github.com/vatix-protocol"
+              href="https://github.com/V-PTL-protocol"
               target="_blank"
               rel="noopener noreferrer"
               className="px-6 py-3 bg-primary-800 border border-primary-700 rounded-lg hover:border-accent-cyan/50 transition-colors flex items-center gap-2"
